@@ -1,0 +1,94 @@
+body {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-color: rgba(250, 235, 215, 0.856);
+    margin: 0;
+    overflow: hidden; /* Prevents scrollbars from appearing if it hits the edge */
+    height: 100vh;
+    width: 100vw;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.question {
+    color: rgb(78, 78, 78);
+}
+
+.cta-container {
+    position: relative;
+}
+
+.cta-yes {
+    margin-right: 100px;
+    margin-top: 0;
+}
+
+.cta-no-perimeter {
+    position: fixed; /* Changed from absolute to fixed */
+    transition: all 0.1s ease;
+    /* Give it an initial position so it doesn't jump weirdly the first time */
+    top: calc(50% - 30px); 
+    left: calc(50%);
+    padding: 30px;
+}
+
+.cta-no {
+    /* margin-top: 30px; */
+    cursor: pointer;
+    background-color: rgb(224, 72, 72);
+    color: rgb(87, 11, 11);
+    border: none;
+    border-radius: 10px;
+    padding: 30px;
+    font-size: 18px;
+    box-shadow: 5px 5px rgb(226, 118, 118);
+    cursor: pointer;
+}
+
+.threat-popin {
+    display: none;
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-color: rgba(250, 235, 215, 0.856);
+}
+
+.threat {
+    display: flex;
+    flex-direction: column;
+}
+
+.threat-popin p {
+    color: rgb(226, 41, 41);
+    font-size: 20px;
+    font-weight: 700;
+}
+
+.threat-yes,
+.cta-yes {
+    margin-top: 30px;
+    cursor: pointer;
+    background-color: rgb(64, 218, 64);
+    color: rgb(11, 78, 11);
+    border: none;
+    border-radius: 10px;
+    padding: 30px;
+    font-size: 18px;
+    box-shadow: 5px 5px rgb(137, 230, 137);
+}
+
+.success {
+    display: none;
+    text-align: center;
+    color: rgb(32, 148, 32);
+}
+
+.success p {
+    color: rgb(32, 148, 32);
+}
